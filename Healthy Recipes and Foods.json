@@ -3,16 +3,16 @@
     "id": "amlou_louz",
     "name": "أملو باللوز الرومي",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/healthy_1793917059846.webp",
-    "weeklyOrders": 20,
+    "weeklyOrders": 19,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 13,
-      "weekTargetEndVal": 24,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 8,
+      "weekTargetEndVal": 30,
+      "lastUpdatedDate": "2026-12-03"
     },
     "variants": [
       {
@@ -52,7 +52,7 @@
     "id": "amlou_kawkaw",
     "name": "أملو بالكاوكاو",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/healthy_amlou_kawkaw_50102.webp",
-    "weeklyOrders": 22,
+    "weeklyOrders": 19,
     "variants": [
       {
         "id": "v1",
@@ -91,10 +91,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 6,
-      "weekTargetEndVal": 30,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 15,
+      "weekTargetEndVal": 24,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
@@ -120,17 +120,17 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 8,
-      "weekTargetEndVal": 24,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 14,
+      "weekTargetEndVal": 25,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
     "id": "zit_zitoun",
     "name": "زيت الزيتون",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/healthy_zit_zitoun_60219.webp",
-    "weeklyOrders": 20,
+    "weeklyOrders": 15,
     "isLiquid": true,
     "pricePerKg": 60,
     "sliderType": "half_full",
@@ -148,17 +148,17 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 11,
-      "weekTargetEndVal": 25,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 7,
+      "weekTargetEndVal": 23,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
     "id": "assel_limoun",
     "name": "عسل البرتقال",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/healthy_assel_limoun_65233.webp",
-    "weeklyOrders": 19,
+    "weeklyOrders": 16,
     "pricePerKg": 100,
     "sliderType": "half_full",
     "benefits": [
@@ -175,10 +175,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 5,
-      "weekTargetEndVal": 27,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 7,
+      "weekTargetEndVal": 26,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
@@ -191,10 +191,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 15,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 10,
+      "weekTargetEndVal": 27,
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 250,
     "sliderType": "half_full",
@@ -212,16 +212,16 @@
     "id": "moksarat_assel",
     "name": "مكسرات بالعسل",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/healthy_1793401351067.webp",
-    "weeklyOrders": 20,
+    "weeklyOrders": 17,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 15,
-      "weekTargetEndVal": 22,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 8,
+      "weekTargetEndVal": 26,
+      "lastUpdatedDate": "2026-12-03"
     },
     "fixedOnly": true,
     "fixedWeightGrams": 250,
@@ -241,7 +241,7 @@
     "id": 1793122266916,
     "name": "عسل الخروب",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/healthy_1793122266916_24380.webp",
-    "weeklyOrders": 18,
+    "weeklyOrders": 14,
     "pricePerKg": 240,
     "sliderType": "half_full",
     "benefits": [
@@ -257,17 +257,17 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 13,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 7,
+      "weekTargetEndVal": 22,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
     "id": 1793121927880,
     "name": "عسل السدر",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/healthy_1793121927880_89578.webp",
-    "weeklyOrders": 18,
+    "weeklyOrders": 22,
     "pricePerKg": 200,
     "sliderType": "half_full",
     "benefits": [
@@ -283,10 +283,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 7,
-      "weekTargetEndVal": 24,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 15,
+      "weekTargetEndVal": 28,
+      "lastUpdatedDate": "2026-12-03"
     }
   }
 ]
