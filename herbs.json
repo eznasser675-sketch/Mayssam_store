@@ -3,16 +3,16 @@
     "id": "ward-beldi",
     "name": "الورد البلدي المجفف",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/herbs_1793400604904.webp",
-    "weeklyOrders": 21,
+    "weeklyOrders": 19,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 8,
-      "weekTargetEndVal": 27,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 10,
+      "weekTargetEndVal": 29,
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 300,
     "sliderType": "standard",
@@ -30,16 +30,16 @@
     "id": "dayl-al-hisan",
     "name": "ذيل الحصان (عشبة الكنباث)",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/herbs_1793387644484.webp",
-    "weeklyOrders": 16,
+    "weeklyOrders": 19,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 6,
-      "weekTargetEndVal": 22,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 14,
+      "weekTargetEndVal": 23,
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 600,
     "sliderType": "standard",
@@ -68,32 +68,32 @@
       "تنقع ملعقة صغيرة في كأس ماء ساخن لمدة 10 دقائق وتشرب قبل النوم للاسترخاء.",
       "يستعمل مغلي الخزامى دافئاً كغسول خارجي أو للتبخير في الحمام."
     ],
-    "weeklyOrders": 15,
+    "weeklyOrders": 20,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 5,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 13,
+      "weekTargetEndVal": 26,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
     "id": "zaitra",
     "name": "الزعيترة البلدية",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/herbs_1793917019108.webp",
-    "weeklyOrders": 21,
+    "weeklyOrders": 16,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 12,
-      "weekTargetEndVal": 25,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 10,
+      "weekTargetEndVal": 21,
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 120,
     "sliderType": "standard",
@@ -128,26 +128,26 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 8,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 11,
+      "weekTargetEndVal": 21,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
     "id": "karkadeh",
     "name": "الكركديه (الكاركاديه)",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/herbs_1793916935755.webp",
-    "weeklyOrders": 21,
+    "weeklyOrders": 20,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
+      "weekId": "week_2026-11-30",
       "weekStartVal": 15,
-      "weekTargetEndVal": 24,
-      "lastUpdatedDate": "2026-11-27"
+      "weekTargetEndVal": 26,
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 130,
     "sliderType": "standard",
@@ -176,16 +176,16 @@
       "تنقع ملعقة من أزهار البابونج في كأس ماء مغلي وتغطى لمدة 10 دقائق ثم تصفى وتشرب.",
       "يستخدم منقوعه المبرد ككمادات للعينين أو كغسول مهدئ للبشرة المتهيجة."
     ],
-    "weeklyOrders": 17,
+    "weeklyOrders": 15,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 7,
-      "weekTargetEndVal": 22,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 5,
+      "weekTargetEndVal": 25,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
@@ -203,32 +203,32 @@
       "تنقع وريقات اللويزة في ماء مغلي لمدة 5 إلى 7 دقائق وتغطى للاحتفاظ بزيوتها الطيارة.",
       "تشرب دافئة مساءً قبل النوم بنصف ساعة أو بعد وجبة العشاء الدسمة."
     ],
-    "weeklyOrders": 17,
+    "weeklyOrders": 18,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 10,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 7,
+      "weekTargetEndVal": 29,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
     "id": "naanaa",
     "name": "النعناع المجفف البلدي",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/herbs_1793916894694.webp",
-    "weeklyOrders": 21,
+    "weeklyOrders": 17,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 5,
-      "weekTargetEndVal": 29,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 9,
+      "weekTargetEndVal": 24,
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 200,
     "sliderType": "standard",
@@ -257,16 +257,16 @@
       "يغلى مع الحليب وقطرة زيت زيتون ورشة إبزار ويشرب ساخناً قبل النوم لعلاج البرد.",
       "ينقع في الماء الساخن ويستنشق بخاره لتسريح الأنف والصدر."
     ],
-    "weeklyOrders": 24,
+    "weeklyOrders": 20,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 14,
-      "weekTargetEndVal": 29,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 11,
+      "weekTargetEndVal": 28,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
@@ -279,10 +279,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 6,
-      "weekTargetEndVal": 25,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 15,
+      "weekTargetEndVal": 24,
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 80,
     "sliderType": "standard",
@@ -306,10 +306,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 6,
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 10,
       "weekTargetEndVal": 21,
-      "lastUpdatedDate": "2026-11-27"
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 120,
     "sliderType": "standard",
@@ -338,16 +338,16 @@
       "تطحن وتخلط مع زيت الزيتون الدافئ وتستعمل للتدليك الخارجي للمفاصل وأسفل الظهر.",
       "تستعمل بجرعات صغيرة جداً ومحددة بعد استشارة العطار المختص."
     ],
-    "weeklyOrders": 20,
+    "weeklyOrders": 18,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
+      "weekId": "week_2026-11-30",
       "weekStartVal": 7,
-      "weekTargetEndVal": 26,
-      "lastUpdatedDate": "2026-11-27"
+      "weekTargetEndVal": 29,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
@@ -365,32 +365,32 @@
       "توضع قطعة صغيرة على الجمر للتبخير الشخصي أو تبخير المنزل.",
       "تطحن وتدمج بحذر في خلطات التدليك الدافئة والمساج التقليدي."
     ],
-    "weeklyOrders": 20,
+    "weeklyOrders": 17,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 6,
-      "weekTargetEndVal": 27,
-      "lastUpdatedDate": "2026-11-27"
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 10,
+      "weekTargetEndVal": 24,
+      "lastUpdatedDate": "2026-12-03"
     }
   },
   {
     "id": "qist-hindi",
     "name": "القسط الهندي الطبيعي",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/herbs_1793400707383.webp",
-    "weeklyOrders": 16,
+    "weeklyOrders": 17,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-23",
-      "weekStartVal": 5,
+      "weekId": "week_2026-11-30",
+      "weekStartVal": 13,
       "weekTargetEndVal": 21,
-      "lastUpdatedDate": "2026-11-27"
+      "lastUpdatedDate": "2026-12-03"
     },
     "pricePerKg": 250,
     "sliderType": "standard",
