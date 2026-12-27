@@ -15,16 +15,16 @@
       "يضاف إلى المخبوزات والگرص لرفع قيمتها الغذائية.",
       "يمكن تناوله مع التمر كمقوي طبيعي للأطفال."
     ],
-    "weeklyOrders": 19,
+    "weeklyOrders": 22,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 11,
-      "weekTargetEndVal": 26,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 14,
+      "weekTargetEndVal": 22,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
@@ -42,16 +42,16 @@
       "يستعمل بشكل أساسي لتزيين الحلويات، الصابلي، والمخبوزات.",
       "مثالي للطبخ وتزيين الأطباق التقليدية كالدجاج المحمر واللحم بالبرقوق."
     ],
-    "weeklyOrders": 22,
+    "weeklyOrders": 21,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 14,
-      "weekTargetEndVal": 29,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 15,
+      "weekTargetEndVal": 21,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
@@ -69,16 +69,16 @@
       "تطحن وتضاف فوراً للسلطات أو الياغورت (لا يجب طحنها وتخزينها).",
       "تغلى في الماء للحصول على جيل طبيعي ماسك للشعر."
     ],
-    "weeklyOrders": 17,
+    "weeklyOrders": 20,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 5,
-      "weekTargetEndVal": 29,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 15,
+      "weekTargetEndVal": 20,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
@@ -96,32 +96,32 @@
       "يضاف لعجين الخبز لتعزيز قيمته الغذائية وإعطائه نكهة بلدية.",
       "يخلط القليل منه مع العسل كعلاج طبيعي للزكام وتقوية المناعة."
     ],
-    "weeklyOrders": 12,
+    "weeklyOrders": 23,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 5,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 14,
+      "weekTargetEndVal": 23,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
     "id": "hab_rchad",
     "name": "حب الرشاد",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/seeds_1793917323867.webp",
-    "weeklyOrders": 15,
+    "weeklyOrders": 28,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 9,
-      "weekTargetEndVal": 21,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 10,
+      "weekTargetEndVal": 28,
+      "lastUpdatedDate": "2026-12-27"
     },
     "pricePerKg": 100,
     "sliderType": "standard",
@@ -139,7 +139,7 @@
     "id": "nafe3",
     "name": "النافع",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/seeds_nafe3_91339.webp",
-    "weeklyOrders": 18,
+    "weeklyOrders": 20,
     "pricePerKg": 120,
     "sliderType": "standard",
     "benefits": [
@@ -156,10 +156,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 12,
-      "weekTargetEndVal": 24,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 11,
+      "weekTargetEndVal": 20,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
@@ -177,16 +177,16 @@
       "ترافق النافع دائماً في تحضير الشباكية والحلويات المغربية الأصيلة.",
       "تشرب كشاي مهدئ للأعصاب ومنظم للهضم."
     ],
-    "weeklyOrders": 17,
+    "weeklyOrders": 25,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 14,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 10,
+      "weekTargetEndVal": 25,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
@@ -204,16 +204,16 @@
       "تغلى كشاي خفيف لتهدئة مغص الأطفال والرضع بأمان.",
       "تستعمل كمنكه صحي في بعض الشوربات التقليدية."
     ],
-    "weeklyOrders": 14,
+    "weeklyOrders": 25,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 5,
-      "weekTargetEndVal": 24,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 15,
+      "weekTargetEndVal": 25,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
@@ -231,23 +231,23 @@
       "تطحن وتخلط مع العسل الطبيعي والمكسرات كعلاج مقوي يومي.",
       "ينصح بها في الوصفات الطبيعية للزوجين."
     ],
-    "weeklyOrders": 19,
+    "weeklyOrders": 25,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
+      "weekId": "week_2026-12-21",
       "weekStartVal": 14,
       "weekTargetEndVal": 25,
-      "lastUpdatedDate": "2026-12-03"
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
     "id": "zari3at_broccoli",
     "name": "زريعة البروكلي",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/seeds_zari3at_broccoli_17278.webp",
-    "weeklyOrders": 19,
+    "weeklyOrders": 27,
     "pricePerKg": 180,
     "sliderType": "standard",
     "benefits": [
@@ -264,10 +264,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 12,
-      "weekTargetEndVal": 26,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 13,
+      "weekTargetEndVal": 27,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
@@ -285,32 +285,32 @@
       "تطحن وتخلط مع العسل للاستفادة العلاجية.",
       "يمكن استنباتها كبذور البروكلي وتناول براعمها مع السلطة."
     ],
-    "weeklyOrders": 17,
+    "weeklyOrders": 21,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 11,
-      "weekTargetEndVal": 24,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 7,
+      "weekTargetEndVal": 21,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
     "id": "zari3at_m3adnous",
     "name": "زريعة المعدنوس",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/seeds_1793648709331.webp",
-    "weeklyOrders": 14,
+    "weeklyOrders": 24,
     "ordersConfig": {
       "startMin": 5,
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
+      "weekId": "week_2026-12-21",
       "weekStartVal": 6,
-      "weekTargetEndVal": 21,
-      "lastUpdatedDate": "2026-12-03"
+      "weekTargetEndVal": 24,
+      "lastUpdatedDate": "2026-12-27"
     },
     "pricePerKg": 100,
     "sliderType": "standard",
@@ -328,7 +328,7 @@
     "id": "zari3at_lfessa",
     "name": "زريعة الفصة",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/seeds_zari3at_lfessa_19718.webp",
-    "weeklyOrders": 17,
+    "weeklyOrders": 25,
     "pricePerKg": 100,
     "sliderType": "standard",
     "benefits": [
@@ -345,17 +345,17 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 14,
-      "weekTargetEndVal": 20,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 5,
+      "weekTargetEndVal": 25,
+      "lastUpdatedDate": "2026-12-27"
     }
   },
   {
     "id": "zari3at_krafes",
     "name": "زريعة الكرافس",
     "image": "https://cdn.jsdelivr.net/gh/eznasser675-sketch/Mayssam_store@main/images/seeds_zari3at_krafes_40138.webp",
-    "weeklyOrders": 19,
+    "weeklyOrders": 21,
     "pricePerKg": 100,
     "sliderType": "standard",
     "benefits": [
@@ -372,10 +372,10 @@
       "startMax": 15,
       "endMin": 20,
       "endMax": 30,
-      "weekId": "week_2026-11-30",
-      "weekStartVal": 8,
-      "weekTargetEndVal": 30,
-      "lastUpdatedDate": "2026-12-03"
+      "weekId": "week_2026-12-21",
+      "weekStartVal": 7,
+      "weekTargetEndVal": 21,
+      "lastUpdatedDate": "2026-12-27"
     }
   }
 ]
